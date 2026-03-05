@@ -120,18 +120,6 @@
         <p>
           Aerial robots interacting with objects must perform precise, contact-rich maneuvers under uncertainty. In this paper, we study the problem of aerial ball juggling using a quadrotor equipped with a racket, a task that demands accurate timing, stable control, and continuous adaptation. We propose <strong>JuggleRL</strong>, the first reinforcement learning-based system for aerial juggling. It learns closed-loop policies in large-scale simulation using systematic calibration of quadrotor and ball dynamics to reduce the sim-to-real gap. The training incorporates reward shaping to encourage racket-centered hits and sustained juggling, as well as domain randomization over ball position and coefficient of restitution to enhance robustness and transferability. The learned policy outputs mid-level commands executed by a low-level controller and is deployed zero-shot on real hardware, where an enhanced perception module with a lightweight communication protocol reduces delays in high-frequency state estimation and ensures real-time control. Experiments show that JuggleRL achieves <strong>an average of 311 hits over 10 consecutive trials</strong> in the real world, with <strong>a maximum of 462 hits</strong> observed, far exceeding a model-based baseline that reaches at most 14 hits with an average of 3.1. Moreover, the policy generalizes to unseen conditions, successfully juggling a lighter 5 g ball with an average of 145.9 hits. This work demonstrates that reinforcement learning can empower aerial robots with robust and stable control in dynamic interaction tasks.
         </p>
-      </section>
-
-      <!-- Task -->
-      <section id="task">
-        <h2>Aerial Ball Juggling Task</h2>
-        <p>
-          The task requires a quadrotor equipped with a flat racket to continuously strike a ball upward, sustaining an indefinite juggling sequence. At each contact, the quadrotor must precisely position the racket, control the impact force to redirect the ball to a target apex height, and then reposition for the next hit. This demands tight integration of agile flight control and precise dynamic manipulation under real-world uncertainties.
-        </p>
-        <p>
-          Compared to traditional manipulation tasks, aerial juggling presents unique challenges: the quadrotor is underactuated, the ball follows high-speed ballistic trajectories, and each hit must be accurately timed within a narrow contact window. We target an apex height of approximately 1.7 meters per hit using a standard ball and a lightweight racket.
-        </p>
-
         <div class="metric-grid">
           <div class="metric-card">
             <div class="metric-number">462</div>
@@ -146,6 +134,17 @@
             <div class="metric-label">Real data for training</div>
           </div>
         </div>
+      </section>
+
+      <!-- Task -->
+      <section id="task">
+        <h2>Aerial Ball Juggling Task</h2>
+        <p>
+          The task requires a quadrotor equipped with a flat racket to continuously strike a ball upward, sustaining an indefinite juggling sequence. At each contact, the quadrotor must precisely position the racket, control the impact force to redirect the ball to a target apex height, and then reposition for the next hit. This demands tight integration of agile flight control and precise dynamic manipulation under real-world uncertainties.
+        </p>
+        <p>
+          Compared to traditional manipulation tasks, aerial juggling presents unique challenges: the quadrotor is underactuated, the ball follows high-speed ballistic trajectories, and each hit must be accurately timed within a narrow contact window. We target an apex height of approximately 1.7 meters per hit using a standard ball and a lightweight racket.
+        </p>
       </section>
 
       <!-- Method -->
